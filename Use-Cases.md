@@ -3,3 +3,10 @@
 ![Offerte maken](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model1__Offerte%20Aanmaken_1.png)
 ![Offerte delen](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model2__Offerte%20delen_2.png)
 ![inspecite plannen](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model3__Inspectie%20inplannen_3.png)
+
+![inspecteurs bekijken](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model4__Beschikbaarheid%20inspecteurs%20bekijken_4.png)
+![inspecteurs plannen](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model5__Inspecteur%20Inplannen_5.png)
+![vragen opstellen](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model6__Vragenlijst%20opstellen_6.png)
+![rapport naar klant](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Rapport%20delen%20met%20klant.png)
+![vragen invoegen](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Vragen%20toevoegen.png)
+![vragen deels invoeren](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Vragenlijst%20deels%20invoeren%20in%20systeem.png)
