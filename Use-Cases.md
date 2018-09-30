@@ -1,0 +1,5 @@
+![Gegevens verwerken](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Gegevens%20verwerken.png)
+![Grafieken maken](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Grafieken%20maken.png)
+![Offerte maken](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model1__Offerte%20Aanmaken_1.png)
+![Offerte delen](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model2__Offerte%20delen_2.png)
+![inspecite plannen](https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/UC_Model3__Inspectie%20inplannen_3.png)
