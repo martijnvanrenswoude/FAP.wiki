@@ -1,0 +1,104 @@
+Business event: Klant benadert FestiSpec/FestiSpec benadert klant
+BUC nr: 1
+BUC naam: Wensen bepalen
+Trigger: Klant en FestiSpec gaan om de tafel zitten 
+Precondities: Klant kan FestiSpec bereiken
+Geïnteresseerde stakeholders: Klant, Sales, Inspecteurs, Operations
+Betrokken stakeholders: Klant, Sales
+Scenario: 
+Klant geeft wensen door
+FestiSpec bepaalt of wensen binnen werkzaamheden van FestiSpec vallen
+FestiSpec keurt wensen goed
+Resultaat: De wensen van de klant zijn bepaald
+
+Business event: De wensen van de klant zijn bepaald
+BUC nr: 2
+BUC naam: Plan+offerte aanmaken en versturen
+Trigger: Klantwensen, plan
+Precondities: Eisen klant vallen binnen werkzaamheden FestiSpec
+Geïnteresseerde stakeholders: Klant, Sales, Inspecteurs, Operations
+Betrokken stakeholders: Klant, Sales
+Scenario: 
+- Sales maakt plan op basis van wensen klant
+- Sales maakt offerte aan op basis van plan
+- Sales deelt offerte met de klant
+Resultaat: Offerte is opgemaakt en verstuurd
+
+Business event: Offerte is goedgekeurd door klant
+BUC nr: 3
+BUC naam: Inspecteur(s) inplannen
+Trigger: Goedkeuring klant
+Precondities: Klant heeft de offerte ontvangen en bekeken
+Geïnteresseerde stakeholders: Klant, Sales, Operationele afdeling, Inspecteurs
+Betrokken stakeholders: Sales, Operationele afdeling, Inspecteurs
+Scenario:
+- Datum van inspectie inplannen
+- Kijken of er een medewerker van FestiSpec mee moet
+- Kijken welke inspecteurs beschikbaar zijn
+- Beschikbare inspecteurs nabellen
+- Inspecteur(s) inplannen op datum van inspectie	
+Resultaat: Inspecteurs is/zijn ingepland
+
+Business event: Offerte is goedgekeurd door klant
+BUC nr: 4
+BUC naam: Vragenlijst samenstellen
+Trigger: Goedkeuring klant
+Precondities: Klant heeft de offerte ontvangen en bekeken
+Geïnteresseerde stakeholders: Klant, Sales, Operationele afdeling, Inspecteurs
+Betrokken stakeholders: Sales, Operationele afdeling, Inspecteurs
+Scenario:
+- Vragenlijst opstellen
+- Vragenlijst delen met inspecteur(s) en klant
+Resultaat: Vragenlijst is opgesteld en gedeeld met de inspecteurs en klanten
+
+Business event: Dag van inspectie is aangebroken
+BUC nr: 5
+BUC naam: Inspectie uitvoeren
+Trigger: Inspecteur(s) arriveert/arriveren
+Precondities: Inspecteur(s) is/zijn aanwezig en vragenlijst is opgesteld
+Geïnteresseerde stakeholders: Klant, Inspecteurs, Operational manager
+Betrokken stakeholders: Inspecteurs, Operational manager
+Scenario:
+		- Vragenlijst invullen
+		- Vragenlijsten verzamelen
+		- Gegevens verwerken
+Resultaat: Vragenlijst is ingevuld en gegevens zijn verwerkt
+
+Business event: Inspectie is afgerond
+BUC nr: 6
+BUC naam: Rapport opstellen/delen
+Trigger: Vragenlijsten
+Precondities: Gegevens van vragenlijst zijn verwerkt
+Geïnteresseerde stakeholders: Klant, Inspecteurs, Operational manager
+Betrokken stakeholders: Inspecteurs, Operational manager
+Scenario:
+	- Grafieken maken
+	- Samenvattingen maken
+	- Advies geven
+	- Rapportage delen met klant
+Resultaat: Rapportage is opgesteld en gedeeld met de klant
+Business event: Halverwege of eind van de dag
+BUC nr: 7
+BUC naam: Vragenlijst aanpassen
+Trigger: Klant vindt vragenlijst niet volledig dekkend
+Precondities: Het is een meerdaags evenement
+Geïnteresseerde stakeholders: Klant, Inspecteurs, Operational manager
+Betrokken stakeholders: Inspecteurs, Klant
+Scenario:
+Klant en inspecteurs komen bijeen
+Vragen toevoegen
+Vragen wijzigen
+Vragen verwijderen
+Resultaat: vragenlijst is volledig dekkend
+
+Business event: Moment van samen komen inspecteurs
+BUC nr: 8
+BUC naam: Ter plekke data verzamelen 	
+Trigger: vragenlijst is deels ingevuld
+Precondities: Medewerker FestiSpec is aanwezig op evenement
+Geïnteresseerde stakeholders: 
+Betrokken stakeholders: 
+Scenario:
+Inspecteurs en medewerker FestiSpec komen bijeen
+Inspecteurs voeren deel vragenlijst al door in het systeem
+Resultaat: vragenlijst is volledig dekkend
