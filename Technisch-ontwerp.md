@@ -52,9 +52,30 @@ camelCasing is bijna hetzelfde als PascalCasing. Het enige verschil is dat de ee
 Voor het versie beheer gaan wij gebruik maken van github. Iedereen krijgt een eigen branch met zijn eigen naam erin. Verder hebben we nog een master branch waar alles op gezet wordt. We noteren een github/versie beheerder. Het is de taak aan de beheerder om de conflicts op te lossen en te zorgen dat de master goed up-to-date is.  
 
 ### Datebase ontwerp  
+![EER](https://github.com/martijnvanrenswoude/FAP/blob/Technisch-Ontwerp/EER%20Festispec.png)
 
+**Tabellen per PUC**  
+2.1 Offerte, Plan, Medewerker  
+2.2 Offerte, Klant  
+3.1 Plan, Evenement  
+3.2 Plan, Plan_inspecteur Inspecteur, Inspecteurrooster  
+3.3 Inspecteur, Inspecteurrooster, plan_inspecteur  
+4.1 Standaardvraag, Standaardvragen, Vragen, Vagenlijst  
+5.1 Vragenlijst, Vragen, Standaardvragen  
+5.2 Vragen, Standaardvragen, Evenement, Plan  
+6.1 Vragen, Standaardvragen, Evenement, Plan  
+6.2 Klant, Plan  
+7.1 Vragen, Standaardvraag, Standaardvragen  
+7.2 Vragen, Standaardvraag, Standaardvragen  	
+7.3 Vragen, Standaardvraag, Standaardvragen  
+8.1 Plan, Evenement, Vragenlijst, Vragen, Standaardvragen  
 
-
-
-
-
+### Gebruikte software patronen  
+In de ontwerpfase is het besluit genomen om met een aantal vaste ontwerppatronen (softwarepatronen) te werken. Er is gekozen voor drie patronen, deze worden in dit hoofdstuk verder toegelicht.   
+**Factory method**  
+Om eigenschappen en methoden uniform te houden werken wij volgens het Factory Method principe. Dit houdt in dat, bij het creëren van een object, interfaces worden opgesteld. De subklassen kiezen vervolgens zelf welke klasse ze instantiëren. De applicatie werkt hierdoor volgens een gestandaardiseerd model, met functionaliteit-specifieke instantiëring. Een inspectieformulier heeft bijvoorbeeld een aantal vragen, waarbij de eigenschappen van vragen in de vraag zelf kunnen worden gedefinieerd. Denk hierbij aan bijvoorbeeld de verschillende vraagtypen (multiple choice, open vragen etc.)  
+**Object pool**    
+De applicatie werkt onder andere met inspectieformulieren die voor elk gebruik kunnen worden aangepast. Met dit in het achterhoofd rees bij ons de vraag wat er met al die vragen gebeurt nadat zij zijn beantwoord, aangezien onze applicatie aan een database hangt. We hebben daarom besloten om met een object pool te gaan werken in onze applicatie. De implementatie hiervan is erg goed in te passen naast het Factory Method principe. Een object pool is in principe precies wat de naam doet vermoeden. Een klasse maakt verschillende instanties (objecten) met behulp van de Factory Method, waarna de Object Pool er voor zorgt dat deze gemonitord worden. De objecten zijn door het monitoren herbruikbaar, het is immers inzichtelijk of ze nog in gebruik zijn. Hierdoor hoeft er in het proces niet te worden gewacht tot een bepaald object geïnstantieerd en vrijgegeven is en verloopt de applicatie soepeler.   
+**Singleton**  
+Bij het werken met een Object Pool is het belangrijk om goed af te wegen hoe je met instanties van klassen omgaat. Omdat het correct instantieren van klassen sowieso een belangrijk punt is voor ons hebben wij ervoor gekozen om volgens het Singleton principe te werken. Dit houdt in dat er van elke klasse maar één instantie is, met daarbij een globaal toegangspunt naar deze instantie. Ook wordt er gebruik gemaakt van een Just-In-Time initialisatie, oftewel pas initialiseren bij het eerste gebruik. Dit zorgt ervoor dat er niet onnodig geheugen (en processorcapaciteit bij het initialiseren) in wordt genomen door een instantie die nog helemaal niet wordt gebruikt.  
+ 
