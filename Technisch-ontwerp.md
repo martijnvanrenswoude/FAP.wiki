@@ -140,21 +140,11 @@ Stappenplan:
 * Stap 10: Voer e-mail klant in: “dit is een fout”.
 * Stap 11: Voer telefoonnummer klant in: “0621482915”.
 * Stap 12: Druk op offerte opslaan. 
-* Stap 13: Controleer of er een popup is gekomen met een foutmelding
-
-**Test 3: Sales deelt offerte met de klant**  
-Resultaat: De offerte is verstuurd naar de klant.  
-Stappenplan:    
-* 	Stap 1: Open de “offerte overzicht” pagina in FAP.
-* 	Stap 2: Zoek op klantnaam: “Lowlands”.
-* 	Stap 3: Druk op “Versturen naar klant”.
-* Stap 4: Bevestig door op ”Ja” te klikken.
-* Stap 5: Controleer in de “sales mail” of de offerte is verstuurd naar de klant.
-
+* Stap 13: Controleer of er een popup is gekomen met een foutmelding.
 
 **Test 4: Datum van inspectie inplannen**  
 Resultaat: De datum van de inspectie is ingepland  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Druk op “Nieuwe inspectie”.
 * 	Stap 3: Vul klantnaam in: “Lowlands”.
@@ -165,7 +155,7 @@ Stappenplan:
 
 **Test 5: Datum van inspectie inplannen**  
 Resultaat: De datum van de inspectie is ingepland  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Druk op “Nieuwe inspectie”.
 * 	Stap 3: Vul klantnaam in: “Lowlands”.
@@ -176,7 +166,7 @@ Stappenplan:
 
 **Test 6: Kijken welke inspecteurs beschikbaar zijn**  
 Resultaat: Bekijk of er inspecteurs beschikbaar zijn.  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Zoek op inspectie: “Lowlands”.
 * 	Stap 3: Open inspectie: “Lowlands”.
@@ -198,7 +188,7 @@ Stappenplan:
 
 **Test 8: Vragenlijst opstellen**  
 Resultaat: De vragenlijst is opgesteld  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Zoek op inspectie: “Lowlands”.
 * 	Stap 3: Open inspectie: “Lowlands”.
@@ -209,7 +199,7 @@ Stappenplan:
 
 **Test 9: Vragenlijst opstellen**  
 Resultaat: De vragenlijst is opgesteld  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Zoek op inspectie: “Lowlands”.
 * 	Stap 3: Open inspectie: “Lowlands”.
@@ -220,7 +210,7 @@ Stappenplan:
 
 **Test 10: Vragenlijst delen met inspecteurs en klant**  
 Resultaat: De vragenlijst is gedeeld met de inspecteurs en klant.  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Zoek op inspectie: “Lowlands”.
 * 	Stap 3: Open inspectie: “Lowlands”.
@@ -230,7 +220,7 @@ Stappenplan:
 
 **Test 11: Vragenlijst invullen door inspecteur**  
 Resultaat: De vragenlijst is ingevuld en opgeslagen door de inspecteur.  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Open de gekoppelde vragenlijst voor klantnaam “Lowlands”.
 * 	Stap 3: Druk op de vraag “is het veilig hier?”.
@@ -240,7 +230,7 @@ Stappenplan:
 
 **Test 12: Gegevens verwerken**  
 Resultaat: De vragenlijst is verwerkt.  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Open de gekoppelde vragenlijst voor klantnaam “Lowlands”.
 * 	Stap 3: Druk op knop gegevens verwerken.
@@ -249,7 +239,7 @@ Stappenplan:
 
 **Test 13: Grafieken maken**  
 Resultaat: De grafieken bij de inspectie zijn gegenereerd.  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Open de Inspectie “Lowlands”.
 * 	Stap 3: Druk op knop grafieken genereren.
@@ -257,26 +247,15 @@ Stappenplan:
 
 **Test 14: Rapport delen met klant**  
 Resultaat: Het rapport is verstuurd naar de klant.  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Open de Inspectie “Lowlands”.
 * 	Stap 3: Druk op knop “rapport versturen naar klant”.
 * Stap 4: Controleer in “Festi Spec mail” of er een mail is verstuurd naar de klant.
-
-**Test 15: Vragen toevoegen **  
-Resultaat: Nieuwe vraag is toegevoegd aan vragenlijst  
-Stappenplan:  
-* 	Stap 1: Open de “inspecties” pagina in FAP.
-* 	Stap 2: Zoek op inspectie: “Lowlands”.
-* 	Stap 3: Open inspectie: “Lowlands”.
-* Stap 4: Open vragenlijst.
-* Stap 5: Voer vraag in: “Dit is een nieuwe vraag?”.
-* Stap 6: Druk op opslaan.
-* Stap 7: Open de inspectie opnieuw en controleer of de vraag is toegevoegd. 
 
 **Test 16: Vragen Wijzigen**  
 Resultaat: Vraag is gewijzigd in de lijst  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Zoek op inspectie: “Lowlands”.
 * 	Stap 3: Open inspectie: “Lowlands”.
@@ -288,7 +267,7 @@ Stappenplan:
 
 **Test 17: Vragen verwijderen**  
 Resultaat: Vraag is verwijderd in de lijst  
-Stappenplan:  
+Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Zoek op inspectie: “Lowlands”.
 * 	Stap 3: Open inspectie: “Lowlands”.
