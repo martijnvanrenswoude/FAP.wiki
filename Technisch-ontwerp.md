@@ -145,11 +145,11 @@ Stappenplan:
 **Test 3: Sales deelt offerte met de klant**  
 Resultaat: De offerte is verstuurd naar de klant.  
 Stappenplan:
-**	Stap 1: Open de “offerte overzicht” pagina in FAP.**
-	**Stap 2: Zoek op klantnaam: “Lowlands”.**
-	**Stap 3: Druk op “Versturen naar klant”.**
-**Stap 4: Bevestig door op ”Ja” te klikken.**
-**Stap 5: Controleer in de “sales mail” of de offerte is verstuurd naar de klant.**  
+* 	Stap 1: Open de “offerte overzicht” pagina in FAP.
+* 	Stap 2: Zoek op klantnaam: “Lowlands”.
+* 	Stap 3: Druk op “Versturen naar klant”.
+* Stap 4: Bevestig door op ”Ja” te klikken.
+* Stap 5: Controleer in de “sales mail” of de offerte is verstuurd naar de klant.  
 
 
 **Test 4: Datum van inspectie inplannen**  
@@ -263,7 +263,7 @@ Stappenplan:
 * 	Stap 3: Druk op knop “rapport versturen naar klant”.
 * Stap 4: Controleer in “Festi Spec mail” of er een mail is verstuurd naar de klant.  
 
-**Test 15: Vragen toevoegen **  
+**Test 15: Vragen toevoegen**  
 Resultaat: Nieuwe vraag is toegevoegd aan vragenlijst  
 Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
@@ -296,6 +296,58 @@ Stappenplan:
 * Stap 5: Druk op verwijder bij de  vraag: “Dit is een nieuwe gewijzigde vraag?”.
 * Stap 6: Druk op opslaan.
 * Stap 8: Open de inspectie opnieuw en controleer of de vraag is verwijderd.   
+
+## Technische test
+**Test 1: Offerte aanmaken**  
+* Stap 1: Maak een nieuwe juiste offerte aan in de applicatie
+* Stap 2: Controleer of de ingegeven gegevens overeenkomen in de database
+
+**Test 2: Offerte verwijderen**  
+* Stap 1: Selecteer een offerte
+* Stap 2: Druk op “Verwijderen”
+* Stap 3: Bevestig door op “Ja” te klikken
+* Stap 4: Controleer in de database of de offerte is verwijderd.
+
+**Test 3: Offerte aanpassen**  
+* Stap 1: Selecteer een offerte
+* Stap 2: Maak wijzigingen aan in het document
+* Stap 3: Klik op “Opslaan”
+* Stap 4: Controleer in de database of de offerte juist is gewijzigd.
+
+**Test 4: Dubbele gegevens**  
+* Stap 1: Stel een nieuwe vragenlijst op
+* Stap 2: Vul in deze vragenlijst 2 dezelfde vragen in
+* Stap 3: Klik op “Opslaan”
+* Stap 4: Controleer of de 2 vragen zij opgeslagen in de database zonder foutmeldingen
+
+**Test 5: Offline werken** 
+* Stap 1: Zorg dat het apparaat verbonden is met het internet
+* Stap 2: Log in met account “test-admin” en het wachtwoord “testing”
+* Stap 3: Nadat het inloggen in gelukt, verbreek de verbinding met het internet
+* Stap 4: Controleer of de vragenlijst overzicht te openen is.
+* Stap 5: Open een willekeurige vragenlijst
+* Stap 6: Controleer of deze juist is geopend en alle vragen tonen.
+
+**Test 6: Offline wijzigingen aanbrengen**  
+* Stap 1: Zorg dat het apparaat verbonden is met het internet
+* Stap 2: Log in met account “test-admin” en het wachtwoord “testing”
+* Stap 3: Nadat het inloggen in gelukt, verbreek de verbinding met het internet
+* Stap 4: Maak wijzigingen aan in een willekeurige vragenlijst
+* Stap 5: Klik op “Opslaan”
+* Stap 6: bevestig door op “Ja” te klikken
+* Stap 7: Zorg dat het apparaat weer verbinding heeft met het internet.
+* Stap 8: Controleer of de gemaakte wijzigingen juist zijn verwerkt in de database.
+
+**Test 7: Inloggen met verkeerd wachtwoord**  
+* Stap 1: Maak een nieuwe gebruiker aan in de database met als gebruikersnaam “test1” en als wachtwoord “wachtwoord”
+* Stap 2: Probeer vervolgens in te loggen met als gebruikersnaam “test1” en als wachtwoord “password”
+* Stap 3: Controleer of de applicatie een foutmelding geeft.
+
+**Test 8: Vragenlijst invullen**  
+* Stap 1: Maak een nieuwe vragenlijst aan met de naam “test”
+* Stap 2: Vul 5 nieuwe in
+* Stap 3: Beantwoord de vragen op een inspecteurs account
+* Stap 4: Controleer of de ingevulde vragen goed in de database zijn verwerkt
 
 
 
