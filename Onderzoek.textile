@@ -1,4 +1,0 @@
-In dit onderzoek vergelijken wij soortgelijke ERP systemen met een reeks aan criteria, daarna wordt op basis daarvan een shortlist opgesteld. In deze shortlist komen de beste ERP systemen terug waaruit wij ons ERP systeem op gaan baseren. 
-!https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/Longlist.JPG(Long)!  
-!https://github.com/martijnvanrenswoude/FAP/blob/Functioneel-Ontwerp/Shortlist.JPG(Short)!  
-Hierboven worden de beste 3 ERP systemen weergegeven. Uit het onderzoek blijkt dat deze ERP systemen het beste op het gebied van kwaliteit en functionaliteit scoren.
