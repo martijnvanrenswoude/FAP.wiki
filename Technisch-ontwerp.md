@@ -87,7 +87,7 @@ _Legenda_
 _Voor elk onderdeel kan er tussen de 1 en 5 gescoord worden. Hoger is beter._
 _Wanneer een test lager dan 10 scored, wordt het framework niet gekozen._  
 
-**Gekozen frameworks**  
+## Gekozen frameworks
 **Mvvm Light**  
 Mvvm Light is een handig framework voor de desktop applicatie van FAP. Het zorgt ervoor dat we makkelijker kunnen navigeren tussen ViewModels. Het framework is lightweight en eist niet veel performance.  
 **JSON.net**  
