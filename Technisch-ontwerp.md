@@ -39,13 +39,21 @@ Een van de guidelines die we gaan hanteren is het gebruik van hoofdletters. Hier
 * Namespaces
 * Methods
 * Constructors
-* Properties
+* Properties  
 ![vb 3](https://github.com/martijnvanrenswoude/FAP/blob/Technisch-Ontwerp/CodeVB3.JPG)
+
 camelCasing is bijna hetzelfde als PascalCasing. Het enige verschil is dat de eerste letter van de naam begint met een kleine letter en elk los woord dat daarna volgt wel met een hoofdletter begint. camelCasing passen we toe op de volgende onderdelen:
 * Fields
 * Lokale variabelen
-* Method parameters
+* Method parameters  
 ![vb4](https://github.com/martijnvanrenswoude/FAP/blob/Technisch-Ontwerp/CodeVB4.JPG)
+
+### Versie beheer  
+Voor het versie beheer gaan wij gebruik maken van github. Iedereen krijgt een eigen branch met zijn eigen naam erin. Verder hebben we nog een master branch waar alles op gezet wordt. We noteren een github/versie beheerder. Het is de taak aan de beheerder om de conflicts op te lossen en te zorgen dat de master goed up-to-date is.  
+
+### Datebase ontwerp  
+
+
 
 
 
