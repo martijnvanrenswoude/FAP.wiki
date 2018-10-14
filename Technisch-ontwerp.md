@@ -123,7 +123,7 @@ Stappenplan:
 * Stap 10: Voer e-mail klant in: “lowlands@cool.nl”.
 * Stap 11: Voer telefoonnummer klant in: “0621482915”.
 * Stap 12: Druk op offerte opslaan. 
-* Stap 13: Controleer of de offerte is toegevoegd aan “Offerte overzicht”.
+* Stap 13: Controleer of de offerte is toegevoegd aan “Offerte overzicht”.  
 
 **Test 2: Sales maakt offerte aan op basis van plan**
 Resultaat: Er komt een popup met een foutmelding  
@@ -140,7 +140,17 @@ Stappenplan:
 * Stap 10: Voer e-mail klant in: “dit is een fout”.
 * Stap 11: Voer telefoonnummer klant in: “0621482915”.
 * Stap 12: Druk op offerte opslaan. 
-* Stap 13: Controleer of er een popup is gekomen met een foutmelding.
+* Stap 13: Controleer of er een popup is gekomen met een foutmelding.  
+
+**Test 3: Sales deelt offerte met de klant**  
+Resultaat: De offerte is verstuurd naar de klant.  
+Stappenplan:
+**	Stap 1: Open de “offerte overzicht” pagina in FAP.**
+	**Stap 2: Zoek op klantnaam: “Lowlands”.**
+	**Stap 3: Druk op “Versturen naar klant”.**
+**Stap 4: Bevestig door op ”Ja” te klikken.**
+**Stap 5: Controleer in de “sales mail” of de offerte is verstuurd naar de klant.**  
+
 
 **Test 4: Datum van inspectie inplannen**  
 Resultaat: De datum van de inspectie is ingepland  
@@ -150,7 +160,7 @@ Stappenplan:
 * 	Stap 3: Vul klantnaam in: “Lowlands”.
 * Stap 4: Vul datum van inspectie in: “11-10-2019”.
 * Stap 5: Druk op opslaan.
-* Stap 6: Controleer in het overzicht of de datum is aangepast.
+* Stap 6: Controleer in het overzicht of de datum is aangepast.  
 
 
 **Test 5: Datum van inspectie inplannen**  
@@ -161,7 +171,7 @@ Stappenplan:
 * 	Stap 3: Vul klantnaam in: “Lowlands”.
 * Stap 4: Vul datum van inspectie in: “zeven september”.
 * Stap 5: Druk op opslaan.
-* Stap 6: Controleer of je een popup krijgt met een foutmelding.
+* Stap 6: Controleer of je een popup krijgt met een foutmelding.  
 
 
 **Test 6: Kijken welke inspecteurs beschikbaar zijn**  
@@ -171,7 +181,7 @@ Stappenplan:
 * 	Stap 2: Zoek op inspectie: “Lowlands”.
 * 	Stap 3: Open inspectie: “Lowlands”.
 * Stap 4: Druk op beschikbaarheirheid inspecteurs.
-* Stap 5: Controleer of beschikbaaren inspecteurs worden getoont.
+* Stap 5: Controleer of beschikbaaren inspecteurs worden getoont.  
 
 
 **Test 7: Inspecteur(s) inplannen op inspectie**  
@@ -184,7 +194,7 @@ Stappenplan:
 * Stap 5: Vink inspecteur “Pieter Hendrik” aan.
 * Stap 6: Vink inspecteur “Mark Bijlsma” aan.
 * Stap 7: Druk op “inplannen”.
-* Stap 8: Open de inspectie opnieuw en controleer of de inspecteurs zijn toegevoegd.
+* Stap 8: Open de inspectie opnieuw en controleer of de inspecteurs zijn toegevoegd.  
 
 **Test 8: Vragenlijst opstellen**  
 Resultaat: De vragenlijst is opgesteld  
@@ -195,7 +205,7 @@ Stappenplan:
 * Stap 4: Druk op nieuwe vragenlijst.
 * Stap 5: Voer vraag in: “Dit is een test vraag?”.
 * Stap 6: Druk op opslaan.
-* Stap 8: Open de inspectie opnieuw en controleer of de vraag is toegevoegd.
+* Stap 8: Open de inspectie opnieuw en controleer of de vraag is toegevoegd.  
 
 **Test 9: Vragenlijst opstellen**  
 Resultaat: De vragenlijst is opgesteld  
@@ -206,7 +216,7 @@ Stappenplan:
 * Stap 4: Druk op nieuwe vragenlijst.
 * Stap 5: Voer vraag in: “Dit is een test vraag?”.
 * Stap 6: Druk op opslaan.
-* Stap 8: Open de inspectie opnieuw en controleer of de vraag is toegevoegd.
+* Stap 8: Open de inspectie opnieuw en controleer of de vraag is toegevoegd.  
 
 **Test 10: Vragenlijst delen met inspecteurs en klant**  
 Resultaat: De vragenlijst is gedeeld met de inspecteurs en klant.  
@@ -215,7 +225,7 @@ Stappenplan:
 * 	Stap 2: Zoek op inspectie: “Lowlands”.
 * 	Stap 3: Open inspectie: “Lowlands”.
 * Stap 4: Druk op “vragenlijst delen met klant en inspecteurs”.
-* Stap 5: Controleer in de “Festi Spec Mail” of er een mail is verzonden naar de klant en alle inspecteurs
+* Stap 5: Controleer in de “Festi Spec Mail” of er een mail is verzonden naar de klant en alle inspecteurs  
 
 
 **Test 11: Vragenlijst invullen door inspecteur**  
@@ -226,7 +236,7 @@ Stappenplan:
 * 	Stap 3: Druk op de vraag “is het veilig hier?”.
 * Stap 4: Vul bij antwoord in: “Ja”.
 * Stap 5: Sla het antwoord op. 
-* Stap 6: Controleer of het antwoord is opgeslagen bij de gekoppelde vragenlijsten. 
+* Stap 6: Controleer of het antwoord is opgeslagen bij de gekoppelde vragenlijsten.   
 
 **Test 12: Gegevens verwerken**  
 Resultaat: De vragenlijst is verwerkt.  
@@ -235,7 +245,7 @@ Stappenplan:
 * 	Stap 2: Open de gekoppelde vragenlijst voor klantnaam “Lowlands”.
 * 	Stap 3: Druk op knop gegevens verwerken.
 * Stap 4: Open de “inspecties” pagina in FAP.
-* Stap 5: Controleer of het alle gegevens zijn verwerkt. 
+* Stap 5: Controleer of het alle gegevens zijn verwerkt.   
 
 **Test 13: Grafieken maken**  
 Resultaat: De grafieken bij de inspectie zijn gegenereerd.  
@@ -243,7 +253,7 @@ Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Open de Inspectie “Lowlands”.
 * 	Stap 3: Druk op knop grafieken genereren.
-* Stap 4: Controleer of er grafieken zijn gegenereerd.
+* Stap 4: Controleer of er grafieken zijn gegenereerd.  
 
 **Test 14: Rapport delen met klant**  
 Resultaat: Het rapport is verstuurd naar de klant.  
@@ -251,7 +261,18 @@ Stappenplan:
 * 	Stap 1: Open de “inspecties” pagina in FAP.
 * 	Stap 2: Open de Inspectie “Lowlands”.
 * 	Stap 3: Druk op knop “rapport versturen naar klant”.
-* Stap 4: Controleer in “Festi Spec mail” of er een mail is verstuurd naar de klant.
+* Stap 4: Controleer in “Festi Spec mail” of er een mail is verstuurd naar de klant.  
+
+**Test 15: Vragen toevoegen **  
+Resultaat: Nieuwe vraag is toegevoegd aan vragenlijst  
+Stappenplan:
+* 	Stap 1: Open de “inspecties” pagina in FAP.
+* 	Stap 2: Zoek op inspectie: “Lowlands”.
+* 	Stap 3: Open inspectie: “Lowlands”.
+* Stap 4: Open vragenlijst.
+* Stap 5: Voer vraag in: “Dit is een nieuwe vraag?”.
+* Stap 6: Druk op opslaan.
+* Stap 7: Open de inspectie opnieuw en controleer of de vraag is toegevoegd.   
 
 **Test 16: Vragen Wijzigen**  
 Resultaat: Vraag is gewijzigd in de lijst  
@@ -263,7 +284,7 @@ Stappenplan:
 * Stap 5: Druk op edit bij vraag: “Dit is een nieuwe vraag?”.
 * Stap 5: Wijzig de vraag naar: “Dit is een nieuwe gewijzigde vraag?”.
 * Stap 6: Druk op opslaan.
-* Stap 8: Open de inspectie opnieuw en controleer of de vraag is gewijzigd. 
+* Stap 8: Open de inspectie opnieuw en controleer of de vraag is gewijzigd.   
 
 **Test 17: Vragen verwijderen**  
 Resultaat: Vraag is verwijderd in de lijst  
@@ -274,7 +295,7 @@ Stappenplan:
 * Stap 4: Open vragenlijst.
 * Stap 5: Druk op verwijder bij de  vraag: “Dit is een nieuwe gewijzigde vraag?”.
 * Stap 6: Druk op opslaan.
-* Stap 8: Open de inspectie opnieuw en controleer of de vraag is verwijderd. 
+* Stap 8: Open de inspectie opnieuw en controleer of de vraag is verwijderd.   
 
 
 
