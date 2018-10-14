@@ -70,7 +70,7 @@ Voor het versie beheer gaan wij gebruik maken van github. Iedereen krijgt een ei
 7.3 Vragen, Standaardvraag, Standaardvragen  
 8.1 Plan, Evenement, Vragenlijst, Vragen, Standaardvragen  
 
-### Gebruikte software patronen  
+## Gebruikte software patronen  
 In de ontwerpfase is het besluit genomen om met een aantal vaste ontwerppatronen (softwarepatronen) te werken. Er is gekozen voor drie patronen, deze worden in dit hoofdstuk verder toegelicht.   
 **Factory method**  
 Om eigenschappen en methoden uniform te houden werken wij volgens het Factory Method principe. Dit houdt in dat, bij het creëren van een object, interfaces worden opgesteld. De subklassen kiezen vervolgens zelf welke klasse ze instantiëren. De applicatie werkt hierdoor volgens een gestandaardiseerd model, met functionaliteit-specifieke instantiëring. Een inspectieformulier heeft bijvoorbeeld een aantal vragen, waarbij de eigenschappen van vragen in de vraag zelf kunnen worden gedefinieerd. Denk hierbij aan bijvoorbeeld de verschillende vraagtypen (multiple choice, open vragen etc.)  
@@ -79,3 +79,24 @@ De applicatie werkt onder andere met inspectieformulieren die voor elk gebruik k
 **Singleton**  
 Bij het werken met een Object Pool is het belangrijk om goed af te wegen hoe je met instanties van klassen omgaat. Omdat het correct instantieren van klassen sowieso een belangrijk punt is voor ons hebben wij ervoor gekozen om volgens het Singleton principe te werken. Dit houdt in dat er van elke klasse maar één instantie is, met daarbij een globaal toegangspunt naar deze instantie. Ook wordt er gebruik gemaakt van een Just-In-Time initialisatie, oftewel pas initialiseren bij het eerste gebruik. Dit zorgt ervoor dat er niet onnodig geheugen (en processorcapaciteit bij het initialiseren) in wordt genomen door een instantie die nog helemaal niet wordt gebruikt.  
  
+##  Onderzoek frameworks  
+In dit onderzoek worden de gekozen frameworks voor FAP (FestiSpec Administrative Program) vastgesteld. Het gebruik maken van frameworks kan ons veel tijd schelen aangezien ons team dan geen extra code hoeft te produceren.    
+![Tabel](https://github.com/martijnvanrenswoude/FAP/blob/Technisch-Ontwerp/Onderzoek%20tabel.JPG)  
+
+_Legenda  _
+_Voor elk onderdeel kan er tussen de 1 en 5 gescoord worden. Hoger is beter._
+_Wanneer een test lager dan 10 scored, wordt het framework niet gekozen._  
+
+**Gekozen frameworks**  
+**Mvvm Light**  
+Mvvm Light is een handig framework voor de desktop applicatie van FAP. Het zorgt ervoor dat we makkelijker kunnen navigeren tussen ViewModels. Het framework is lightweight en eist niet veel performance.  
+**JSON.net**  
+Het kan handig zijn om lokaal data te cachen. Bijvoorbeeld wanneer de gebruiker offline is kunnen we tijdelijk de toegevoegde/gewijzigde data in een json file opslaan. Later wanneer de gebruiker weer een internet connectie heeft kunnen we de database syncen met de data die opgeslagen staat in de json file.  
+**Entity Framework**  
+Wij gebruiken Entity framework zodat we onze models automatisch in de database kunnen verwerken, en database gegevens kunnen omzetten naar models. Dit bespaard ons veel tijd omdat wij dan zelf geen queries per model hoeven te schrijven.  
+**Nunit**  
+NUnit is een testframework wat extra functionaliteit toevoegt naast de standaard test functionaliteit van Visual Studio. Testen is van belang om in een vroeg stadium fouten in de code te vermijden.  
+**Gmap.NET.Windows**  
+Gmap is een crossplatform oplossing die een google maps form control toevoegt. Hiermee kunnen we de locaties weergeven van geregistreerde festivals.  
+
+
