@@ -3,17 +3,23 @@
 ## Inhoud
 1.  Startup handleiding  
 2.  Deployment handleiding  
-3.  Software architechtuur  
+3.  Softwarearchitectuur  
 4.  Coding guidelines  
 5.  Versie beheer  
-6.  Datebase ontwerp  
+6.  Database ontwerp  
 7.  Gebruikte software patronen  
 8.  Onderzoek frameworks  
 9.  Gekozen frameworks  
 10. Test plan  
 
 ## Startup handleiding  
-Een nieuwe ontwikkelaar hoeft niet bijzonder veel stappen te ondernemen om mee te kunnen ontwikkelen aan het project. We werken in de taal c#, waarbij wij gebruik maken van de ontwikkelomgeving Visual Studio. Mocht een ontwikkelaar echter de voorkeur geven aan een andere omgeving kan dit natuurlijk ook. Om tegelijk aan het project te kunnen werken wordt er gebruik gemaakt van codeshare platform GitHub; het linkadres naar onze Git is https://github.com/martijnvanrenswoude/FAP. Als de ontwikkelaar vanuit GitHub het project “clonet” (d.w.z. overnemen in zijn eigen ontwikkelomgeving) kan hij/zij in principe beginnen met coderen. In dit project zitten alle packages en de solution et cetera opgenomen. Ook zal de nieuwe werknemer toegang moeten krijgen tot de database, hiervoor dient een databaseconnectie en configuratie te worden ingesteld. Zodra de database op een server draait zal het serveradres en het wachtwoord van de database in dit bestand worden toegevoegd. Het enige wat een nieuwe ontwikkelaar dan zou hoeven doen is in hij/haar ontwikkelomgeving, met connectie gegevens van de database, de server toevoegen binnen het lokale project(hoe dit moet hangt van de ontwikkelomgeving af).
+Het is mogelijk dat er een nieuwe ontwikkelaar toetreedt tot ons team. Om de toetreding zo soepel mogelijk te laten verlopen is er onderstaand een startup handleiding uiteengezet. We gaan hierbij uit van een toetreder die kennis heeft van programmeren en zullen dan ook geen verdere uitleg geven over programmeren an sich.
+
+_De omgeving_
+
+In dit project werkt Epic Enterprise in de .NET taal C#. We gebruiken hiervoor Visual Studio Enterprise 2017 en raden een nieuwe ontwikkelaar aan dit ook te doen. Onderstaand volgt een korte uitleg waarin we het downloaden en installeren van Visual Studio Enterprise 2017 toelichten.
+
+1)	Visual Studio Enterprise kun je downloaden via de volgende link: [https://visualstudio.microsoft.com/downloads/ ](visualstudio download)
 
 ##  Deployment handleiding  
 Het installeren van het product is niet heel ingewikkeld. Er wordt een runnable versie van de applicatie aangeleverd voor installatie op desktops, de webversie vereist geen installatie. Het aanmaken van accounts etc gebeurt in de applicatie zelf, waarbij wij van te voren al een aantal accounts zullen aanmelden in overleg met de klant zodat het verdelen van gebruikersrechten et cetera soepel verloopt. De applicatie dient gekoppeld te worden aan een database, bij levering zal de database op een server draaien de applicatie zal het juiste serveradres en wachtwoord nodig hebben dit zal binnen de applicatie in een formulier ingevoegd kunnen worden bij de opties van het programma.
