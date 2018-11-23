@@ -8,5 +8,5 @@
 * [Datebase ontwerp](https://github.com/martijnvanrenswoude/FAP/wiki/Datebase-ontwerp)
 * [Gebruikte software patronen](https://github.com/martijnvanrenswoude/FAP/wiki/Gebruikte-software-patronen)
 * [Onderzoek frameworks](https://github.com/martijnvanrenswoude/FAP/wiki/Onderzoek-frameworks)
-* [Gekozen frameworks]
-* [Test plan]
+* [Gekozen frameworks](https://github.com/martijnvanrenswoude/FAP/wiki/Gekozen-frameworks)
+* [Test plan](https://github.com/martijnvanrenswoude/FAP/wiki/Test-plan)
