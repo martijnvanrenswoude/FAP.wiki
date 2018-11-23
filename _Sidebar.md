@@ -6,7 +6,7 @@
 * [Coding guidelines](https://github.com/martijnvanrenswoude/FAP/wiki/Coding-guidelines)
 * [Versie beheer](https://github.com/martijnvanrenswoude/FAP/wiki/Versiebeheer)
 * [Datebase ontwerp](https://github.com/martijnvanrenswoude/FAP/wiki/Datebase-ontwerp)
-* [Gebruikte software patronen]
+* [Gebruikte software patronen](https://github.com/martijnvanrenswoude/FAP/wiki/Gebruikte-software-patronen)
 * [Onderzoek frameworks]
 * [Gekozen frameworks]
 * [Test plan]
