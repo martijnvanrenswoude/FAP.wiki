@@ -1,0 +1,2 @@
+# Versiebeheer
+Voor het versie beheer gaan wij gebruik maken van GitHub. Iedereen krijgt een eigen branch met zijn eigen naam erin. Verder hebben we nog een master branch waar alles op gezet wordt. We noteren een GitHub/versie beheerder. Het is de taak aan de beheerder om de conflicts op te lossen en te zorgen dat de master goed up-to-date is.
