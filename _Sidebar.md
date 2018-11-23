@@ -4,8 +4,8 @@
 * [Deployment handleiding](https://github.com/martijnvanrenswoude/FAP/wiki/Deployment-handleiding)
 * [Softwarearchitectuur](https://github.com/martijnvanrenswoude/FAP/wiki/Softwarearchitectuur)
 * [Coding guidelines](https://github.com/martijnvanrenswoude/FAP/wiki/Coding-guidelines)
-* [Versie beheer] (https://github.com/martijnvanrenswoude/FAP/wiki/Versiebeheer)
-* [Datebase ontwerp]
+* [Versie beheer](https://github.com/martijnvanrenswoude/FAP/wiki/Versiebeheer)
+* [Datebase ontwerp](https://github.com/martijnvanrenswoude/FAP/wiki/Datebase-ontwerp)
 * [Gebruikte software patronen]
 * [Onderzoek frameworks]
 * [Gekozen frameworks]
