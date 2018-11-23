@@ -1,0 +1,3 @@
+**Deployment handleiding**
+
+Het installeren van het product is niet heel ingewikkeld. Er wordt een executable (.exe) van de applicatie aangeleverd voor installatie op desktops, de webversie vereist geen installatie. Het aanmaken van accounts et cetera gebeurt in de applicatie zelf, waarbij wij van tevoren al een aantal accounts zullen aanmelden in overleg met de klant zodat het verdelen van gebruikersrechten et cetera soepel verloopt. De applicatie dient gekoppeld te worden aan een database, bij levering zal de database op een server draaien die door Epic Enterprise wordt geconfigureerd, de applicatie zal het juiste serveradres en wachtwoord nodig hebben dit zal binnen de applicatie in een formulier ingevoegd kunnen worden bij de opties van het programma.
