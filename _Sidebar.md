@@ -3,7 +3,7 @@
 * [Startup handleiding](https://github.com/martijnvanrenswoude/FAP/wiki/Startup-handleiding)
 * [Deployment handleiding](https://github.com/martijnvanrenswoude/FAP/wiki/Deployment-handleiding)
 * [Softwarearchitectuur](https://github.com/martijnvanrenswoude/FAP/wiki/Softwarearchitectuur)
-* [Coding guidelines]
+* [Coding guidelines](https://github.com/martijnvanrenswoude/FAP/wiki/Coding-guidelines)
 * [Versie beheer]
 * [Datebase ontwerp]
 * [Gebruikte software patronen]
